@@ -8,6 +8,8 @@
 **Play the Switch games you own on your Android phone or handheld, natively.** DroidPlay builds your own copy of a Switch game into an Android app: the
 game's code runs directly on the phone's processor, not in an emulator, and its graphics are drawn by the phone's GPU through Vulkan.
 
+Maintainers wanted. [MAINTAINING.md](MAINTAINING.md) explains how this fork's automatic builds work and how to run them without their current maintainer.
+
 It's for players with an Android phone or handheld and a Switch of their own to dump their games from. You build each game once on your computer, and
 DroidPlay installs it on the phone. DroidPlay Core is the engine behind it: [seedds/nxnative](https://github.com/seedds/nxnative), which runs Switch games
 natively on the iPhone, the iPad and the Mac, with an Android port that began as [RogelioLB/nxnative-android](https://github.com/RogelioLB/nxnative-android).
